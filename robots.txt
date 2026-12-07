@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tioutikenza.github.io/tiouti-zakia-portfolio/sitemap.xml

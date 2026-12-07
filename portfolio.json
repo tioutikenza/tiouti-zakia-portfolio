@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Tiouti Zakia",
+    "title": "Computer Science student",
+    "availability": "Available for freelance",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "hibazakia963@gmail.com",
+    "location": "Bouira ",
+    "linkedin": "",
+    "github": "https://github.com/tioutikenza",
+    "otherLinks": []
+  },
+  "education": [
+    {
+      "id": "education-4d2619b9-10ca-42aa-9ffc-c6281a8c713c",
+      "institution": "University of constantine",
+      "degree": "BSc Computer Science",
+      "graduationYear": 2026,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "experience": [
+    {
+      "id": "experience-55542ea5-2f15-4d3e-b9ff-b44af2dbb1cb",
+      "role": "Web Development Intern",
+      "organization": "Bright Labs",
+      "period": "Jun 2025 – Aug 2025",
+      "description": "Built reusable UI components in React and helped ship a customer dashboard used by 2,000+ people."
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-82279700-36eb-4fff-8b19-06175de38da6",
+      "name": "TypeScript",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-ec41f6f9-d65a-4e8c-9f88-6442fc62f3fd",
+      "name": "React",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-04c72884-06f5-4b78-8c10-bbc37502ff35",
+      "name": "Python",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-4491972a-fa99-4f06-9354-1ff6a3b2b2a2",
+      "name": "Git",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-bfe6e067-f29d-45a3-ad5a-ef1c22a5eb7c",
+      "title": "Campus events app",
+      "description": "A mobile-friendly web app that lists student events and lets clubs post updates. Built with React and Firebase.",
+      "links": [
+        {
+          "id": "link-7db2db8d-3750-42ca-bfef-2ddfcd1495a3",
+          "label": "Live demo",
+          "url": "https://campus-events.example.com"
+        },
+        {
+          "id": "link-1e232f7c-e776-4fa8-a362-690481088373",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/campus-events"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "React",
+        "Firebase",
+        "TypeScript"
+      ],
+      "startDate": "2026",
+      "endDate": "",
+      "featured": true
+    },
+    {
+      "id": "project-dcff043e-c28c-4326-89e7-f130fc561719",
+      "title": "Study timer",
+      "description": "A tiny focus timer with a Pomodoro mode and simple stats. My first project using TypeScript.",
+      "links": [
+        {
+          "id": "link-cf04174f-3780-49ac-8414-68b6af3316f2",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/study-timer"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "CSS"
+      ],
+      "startDate": "2024",
+      "endDate": "",
+      "featured": false
+    }
+  ],
+  "publications": [],
+  "certifications": [
+    {
+      "id": "certification-1686d741-5b12-4cf9-a720-eb04dadba89c",
+      "name": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "year": 2026,
+      "url": "https://freecodecamp.example.com/cert"
+    }
+  ],
+  "awards": [
+    {
+      "id": "award-d596db2a-9107-4f3f-ad2e-164f9bde2d5b",
+      "title": "Best First-Year Project",
+      "issuer": "University of constantine ",
+      "year": 2026,
+      "description": "Awarded for the campus events app at the end-of-year showcase."
+    }
+  ],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "modern",
+    "primaryColor": "#7e22ce",
+    "fontSet": "system",
+    "background": "mesh",
+    "colorMode": "light",
+    "surfaceRadius": "rounded",
+    "density": "comfortable",
+    "showNav": true,
+    "heroStyle": "classic"
+  },
+  "updatedAt": "2026-12-07T09:18:45.697Z"
+}
